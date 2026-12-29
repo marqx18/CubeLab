@@ -8,7 +8,7 @@ Time your solves, drill algorithms, and race your past self.</p>
 <p align="center">
   <a href="https://github.com/marqx18/CubeLab/releases/latest"><strong>Download for Mac</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/marqx18/CubeLab/releases">Release notes</a> &nbsp; · &nbsp;
-  <a href="https://unsorted.s.gy/unsorted">Visit Unsorted</a>
+  <a href="https://unsorted.s.gy/">Visit Unsorted</a>
 </p>
 
 ![CubeLab’s timer on macOS showing a 3×3 scramble, solve history, and a personal best](assets/preview.webp)
@@ -36,4 +36,4 @@ Time your solves, drill algorithms, and race your past self.</p>
 
 ---
 
-<p align="center">Made by Marc at <a href="https://unsorted.s.gy/unsorted"><strong>Unsorted.</strong></a><br><em>Built out of curiosity.</em></p>
+<p align="center">Made by Marc at <a href="https://unsorted.s.gy/"><strong>Unsorted.</strong></a><br><em>Built out of curiosity.</em></p>
